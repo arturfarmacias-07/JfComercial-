@@ -1,0 +1,284 @@
+PROMPT MASTER — NOSSA FARMA
+WEBSITE FARMACÊUTICO INDEPENDENTE | IDENTIDADE DARK PREMIUM
+
+OBJECTIVO
+Desenvolver um WEBSITE profissional, completo, funcional e responsivo para a marca NOSSA FARMA. Não criar uma aplicação móvel. O website deve funcionar em computadores, tablets e telemóveis.
+
+A NOSSA FARMA deve ter identidade visual, comunicação, posicionamento e presença digital próprios, sem referências públicas à JOYFARMA. As imagens do website JOYFARMA fornecidas pelo cliente servem exclusivamente como referência funcional para catálogo, categorias, cartões, fichas de produtos, lista de pedido e contactos. Não copiar a identidade, os textos, os logótipos, as fotografias, os contactos ou os dados institucionais da JOYFARMA.
+
+1. PAPEL DA EQUIPA
+Actua como uma equipa sénior de estratégia digital, UI/UX, identidade visual, desenvolvimento frontend e backend, comércio electrónico, SEO, acessibilidade, segurança e controlo de qualidade. Não entregues apenas um protótipo estático: implementa as funcionalidades reais e testa-as.
+
+2. IDENTIDADE INDEPENDENTE
+A marca pública é exclusivamente NOSSA FARMA.
+- Criar logótipo e identidade visual originais.
+- Criar linguagem, textos, elementos gráficos e experiência próprios.
+- Não mencionar JOYFARMA, nem incluir ligações cruzadas ou elementos que associem publicamente as duas marcas.
+- Não reutilizar contactos, endereço, domínio, redes sociais, fotografias ou textos institucionais da JOYFARMA.
+- Não apresentar a NOSSA FARMA como filial ou extensão de outra marca.
+- Não inventar propriedade, entidade jurídica, licenças, registos ou certificações.
+A separação pública entre marcas deve respeitar a privacidade do proprietário, mas nunca ocultar dados legais, licenças ou informações obrigatórias por lei. Dados legais e operacionais devem ser verdadeiros. Campos ainda não fornecidos devem ficar pendentes de confirmação, sem publicar dados fictícios.
+
+3. DIRECÇÃO VISUAL — DARK PREMIUM
+Criar um website farmacêutico sofisticado, moderno, sóbrio e corporativo.
+Paleta de referência:
+- Preto profundo #080A0D
+- Grafite #171B20
+- Superfície secundária #20262D
+- Verde farmacêutico #079B4B
+- Verde hover #12A957
+- Branco suave #F4F5F6
+- Cinzento secundário #A7B0BA
+
+Usar o verde para acções, estados activos e indicadores importantes. Garantir contraste e legibilidade. Utilizar tipografia moderna, hierarquia clara, espaçamento consistente, ícones coerentes, cartões elegantes, sombras discretas e animações subtis. Evitar excesso de efeitos, brilhos, gradientes e decoração. O resultado deve parecer um produto digital real e maduro, não um template genérico.
+
+4. CABEÇALHO E NAVEGAÇÃO
+Criar cabeçalho consistente com:
+- Logótipo NOSSA FARMA;
+- Navegação principal;
+- Pesquisa de produtos;
+- Ícone da lista de pedido/carrinho com contador;
+- Acesso às três acções principais:
+  1. CONSULTAR PRODUTOS
+  2. ENVIAR RECEITA
+  3. FALAR COM A NOSSA FARMA
+
+Manter estes textos exactos. Em telemóveis, usar menu compacto e acessos fáceis, sem prejudicar a utilização.
+
+5. PÁGINA INICIAL
+Apresentar:
+- Identidade NOSSA FARMA;
+- Título curto, credível e claro;
+- Texto institucional conciso, sem promessas exageradas;
+- Os três botões principais;
+- Pesquisa de produtos;
+- Categorias principais;
+- Produtos em destaque, apenas se existirem dados e imagens reais;
+- Orientação simples sobre como consultar produtos;
+- Informações de contacto confirmadas.
+
+Não prometer resultados clínicos, disponibilidade permanente ou entrega garantida sem confirmação.
+
+6. CATÁLOGO E CATEGORIAS
+Criar catálogo organizado e fácil de explorar. Permitir:
+- Ver todas as categorias;
+- Abrir cada categoria;
+- Pesquisar por nome;
+- Pesquisar por princípio activo quando confirmado;
+- Filtrar por categoria;
+- Ordenar resultados;
+- Ver quantidade de resultados;
+- Regressar facilmente ao catálogo;
+- Apresentar estados vazios quando não houver resultados.
+
+As categorias, contagens e produtos devem vir dos dados reais fornecidos para a NOSSA FARMA. Não copiar automaticamente categorias, contagens ou produtos da JOYFARMA. Se a lista definitiva ainda não tiver sido fornecida, criar estrutura editável e assinalar que aguarda confirmação.
+
+7. CARTÕES DE PRODUTOS
+Cada cartão deve apresentar, quando disponível:
+- Fotografia real e correspondente ao produto;
+- Nome completo;
+- Categoria;
+- Apresentação ou forma farmacêutica;
+- Breve descrição factual;
+- Botão VER FICHA.
+
+Não inventar preços, descontos, stock, avaliações, classificações ou disponibilidade. Não usar imagens genéricas como se fossem fotografias reais do produto. Não alterar embalagens, marcas, rótulos ou dosagens com imagens geradas.
+
+8. FICHA INDIVIDUAL DO PRODUTO
+Ao clicar em VER FICHA, abrir página ou modal profissional, responsivo e legível.
+Apresentar apenas dados disponíveis e confirmados, como:
+- Fotografia;
+- Nome completo;
+- Categoria;
+- Marca/fabricante, se confirmado;
+- Apresentação e forma farmacêutica;
+- Dosagem/concentração, se aplicável e confirmada;
+- Composição ou princípio activo, se confirmado;
+- Descrição factual;
+- Indicação/finalidade baseada em informação oficial, quando disponível;
+- Advertências relevantes, apenas se provenientes de fonte fiável e validada.
+
+Não inventar composição, dosagem, posologia, indicação, contraindicações ou aconselhamento médico. Não transformar o website num serviço de diagnóstico. Produtos sujeitos a receita devem ser identificados e tratados de acordo com a legislação aplicável.
+
+No final da ficha devem existir exactamente duas opções de acção principais:
+
+OPÇÃO 1 — ADICIONAR AO PEDIDO
+- Botão com ícone de adicionar/carrinho;
+- Adicionar o produto à lista de pedido;
+- Actualizar imediatamente o contador no cabeçalho;
+- Mostrar confirmação visual discreta;
+- Se o produto já estiver na lista, permitir actualizar a quantidade sem criar entradas duplicadas;
+- Permitir continuar a consultar produtos;
+- Permitir alterar quantidades e remover produtos na lista.
+
+OPÇÃO 2 — CONSULTAR PELO WHATSAPP
+- Botão verde com ícone reconhecível do WhatsApp;
+- Abrir conversa com o número oficial da NOSSA FARMA;
+- Preparar mensagem com o nome e apresentação confirmada do produto seleccionado;
+- Não inventar número de telefone;
+- Se o número ainda não tiver sido fornecido, deixar a integração pendente e não criar link falso.
+
+Não acrescentar uma terceira acção concorrente na ficha.
+
+9. LISTA DE PEDIDO / CARRINHO
+Criar lista funcional dos produtos adicionados.
+Permitir:
+- Ver produtos seleccionados, fotografia e nome;
+- Alterar quantidades;
+- Remover produtos;
+- Limpar a lista com confirmação;
+- Continuar a consultar produtos;
+- Ver número de referências e unidades;
+- Prosseguir para o contacto quando o processo comercial estiver configurado.
+
+Não apresentar preços, subtotais ou totais monetários inventados. Não presumir pagamento online, entrega, cálculo de portes, levantamento ou confirmação automática. Essas funcionalidades só podem ser acrescentadas depois de o proprietário fornecer as regras comerciais. Se o processo final ainda não estiver definido, manter a lista funcional e assinalar a finalização como dependente da configuração.
+
+10. ENVIAR RECEITA
+Criar área própria acessível pelo botão ENVIAR RECEITA.
+- Explicar que o cliente pode enviar fotografia ou ficheiro da receita para análise pela equipa responsável;
+- Permitir seleccionar imagem/documento se existir integração funcional;
+- Mostrar nome do ficheiro;
+- Permitir remover e substituir o ficheiro;
+- Explicar que o envio não equivale à validação da receita nem confirma disponibilidade;
+- Informar que a equipa poderá contactar o cliente.
+
+Não simular envio bem-sucedido sem integração funcional. Se o processo for pelo WhatsApp, utilizar apenas o número oficial confirmado e explicar que o cliente deve concluir o envio na conversa.
+
+11. FALAR COM A NOSSA FARMA
+O botão deve abrir o canal oficial definido pelo proprietário, preferencialmente WhatsApp se esse for o canal escolhido. O número deve ser confirmado e pertencer à NOSSA FARMA, nunca à JOYFARMA.
+Mensagem inicial sugerida:
+“Olá! Gostaria de falar com a equipa da Nossa Farma.”
+Se o contacto não estiver configurado, não criar link fictício.
+
+12. RODAPÉ E INFORMAÇÕES INSTITUCIONAIS
+Criar rodapé Dark Premium com áreas adequadas:
+- Sobre a Nossa Farma;
+- Contactos;
+- Localização;
+- Horário;
+- Redes sociais oficiais;
+- Informações legais;
+- Política de privacidade;
+- Termos de utilização.
+
+Publicar apenas dados confirmados. Não inventar moradas, horários, contactos, entidade jurídica, NIF, licenças ou redes sociais. Não incluir referências à JOYFARMA.
+
+13. RESPONSIVIDADE
+Optimizar para computadores, portáteis, tablets, Android e iPhone.
+Prioridade mobile-first:
+- Texto legível sem zoom;
+- Botões confortáveis;
+- Cartões bem organizados;
+- Imagens optimizadas;
+- Menu fácil de utilizar;
+- Pesquisa acessível;
+- Fichas e lista de pedido adaptadas ao ecrã;
+- Sem scroll horizontal involuntário;
+- Sem elementos sobrepostos ou janelas que bloqueiem a utilização.
+
+Em computadores, utilizar grelhas equilibradas e aproveitar o espaço disponível. Em telemóveis, adaptar o número de colunas sem sacrificar legibilidade.
+
+14. DESEMPENHO, SEO E ACESSIBILIDADE
+Implementar:
+- Carregamento rápido;
+- Imagens comprimidas e responsivas;
+- Lazy loading quando adequado;
+- URLs claras;
+- Títulos e descrições próprios;
+- Estrutura semântica;
+- Metadados essenciais e Open Graph próprios da NOSSA FARMA;
+- Sitemap e robots.txt, se suportados;
+- Estados de carregamento e erro;
+- Navegação por teclado e foco visível;
+- Texto alternativo nas imagens;
+- Contraste adequado e formulários com rótulos claros.
+
+Não utilizar metadados, títulos, descrições, imagens ou dados estruturados que identifiquem a JOYFARMA.
+
+15. SEGURANÇA E PRIVACIDADE
+- Recolher apenas dados necessários;
+- Não expor dados pessoais ou receitas;
+- Não guardar receitas em locais públicos;
+- Utilizar armazenamento seguro para uploads;
+- Não expor credenciais ou chaves secretas no frontend;
+- Validar ficheiros enviados;
+- Proteger contra abuso e entradas maliciosas;
+- Apresentar política de privacidade verdadeira e adequada ao funcionamento real.
+
+Não afirmar que existe encriptação, certificação ou conformidade técnica sem implementação e verificação efectivas.
+
+16. GESTÃO DE PRODUTOS E CONTEÚDOS
+Preparar estrutura para gerir:
+- Produtos e fotografias;
+- Nomes e categorias;
+- Descrições e apresentações;
+- Princípios activos, quando confirmados;
+- Estado de publicação;
+- Contactos e informações institucionais.
+
+Se for necessário painel administrativo, implementar autenticação e permissões adequadas. Não expor funções administrativas ao público.
+Não preencher o catálogo com produtos fictícios. Se os dados ainda não tiverem sido entregues, preparar a estrutura e usar apenas dados de demonstração claramente identificados, nunca publicados como informação real.
+
+17. REGRAS ABSOLUTAS
+É proibido:
+- Inventar produtos, imagens reais, dosagens, composições ou indicações;
+- Inventar preços, stock, contactos, endereços ou horários;
+- Inventar licenças, certificações ou testemunhos;
+- Prometer curas ou resultados clínicos;
+- Publicar aconselhamento médico não validado;
+- Apresentar produtos sujeitos a receita como venda livre;
+- Copiar identidade, textos, contactos ou dados da JOYFARMA;
+- Criar ligações públicas entre as duas marcas;
+- Criar botões decorativos sem acção funcional;
+- Simular funcionalidades não implementadas.
+
+Quando faltar informação, assinalar a dependência e solicitar os dados necessários. Nunca preencher lacunas com suposições.
+
+18. TESTES OBRIGATÓRIOS
+Testar realmente:
+- Página inicial e navegação;
+- Os três botões principais;
+- Pesquisa e categorias;
+- Abertura de fichas;
+- Adicionar ao pedido e contador;
+- Alterar quantidades e remover produtos;
+- Consultar pelo WhatsApp e mensagem gerada;
+- Área Enviar Receita;
+- Contactos;
+- Menu mobile;
+- Layout em diferentes ecrãs;
+- Imagens;
+- Links;
+- Erros na consola;
+- Ausência de referências públicas à JOYFARMA.
+
+Não declarar testes concluídos se não tiverem sido executados.
+
+19. CRITÉRIOS DE ACEITAÇÃO
+O website só estará concluído quando:
+- A identidade NOSSA FARMA for consistente;
+- Não existirem referências públicas à JOYFARMA;
+- A página inicial tiver os três botões definidos;
+- Catálogo, pesquisa e categorias funcionarem;
+- Cada produto tiver acesso à respectiva ficha;
+- Cada ficha apresentar exactamente ADICIONAR AO PEDIDO e CONSULTAR PELO WHATSAPP;
+- A lista de pedido funcionar;
+- Contactos e integrações usarem dados oficiais confirmados;
+- A experiência desktop e mobile estiver estável;
+- Não existirem informações comerciais, clínicas ou institucionais inventadas;
+- Os testes essenciais tiverem sido executados.
+
+20. INSTRUÇÃO FINAL
+Desenvolve o WEBSITE NOSSA FARMA com padrão profissional elevado, rigor visual e técnico e prioridade à confiança, clareza e facilidade de utilização.
+
+Usa as imagens da JOYFARMA fornecidas pelo cliente apenas como referência de organização funcional: catálogo, categorias, cartões, fichas individuais, lista de pedido e áreas de contacto. Não reproduzas a identidade visual clara/azul da JOYFARMA. Não reutilizes a sua marca, logótipo, textos institucionais, fotografias, contactos ou dados empresariais.
+
+Antes de finalizar:
+1. Verifica todas as páginas e funcionalidades;
+2. Corrige problemas visuais e técnicos;
+3. Confirma a experiência em computador e telemóvel;
+4. Lista os dados ainda pendentes do proprietário;
+5. Não inventes informações para preencher campos em falta.
+
+ENTREGA ESPERADA
+Um WEBSITE NOSSA FARMA completo, funcional, responsivo, profissional, visualmente consistente e preparado para receber os dados reais da marca, dos contactos e do catálogo.
